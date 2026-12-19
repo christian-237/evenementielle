@@ -1,0 +1,30 @@
+# Configuration locale (secrets / spécifique machine)
+/config/config.local.php
+
+# Base SQLite locale (données)
+/storage/database.sqlite
+/storage/database.sqlite-shm
+/storage/database.sqlite-wal
+/storage/database.sqlite-journal
+/storage/*.sqlite
+/storage/*.sqlite3
+/storage/*-before-*.sqlite
+
+# Logs
+/storage/logs/*.log
+/storage/logs/*.txt
+
+# Archives / build
+/dist/
+/*.zip
+
+# Fichiers locaux / OS / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Outils locaux
+/.playwright-mcp/
